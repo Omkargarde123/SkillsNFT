@@ -2,7 +2,7 @@
 
 A modern, high-fidelity conceptual frontend application built to showcase a decentralized skill verification and NFT credentialing system. 
 
-🚀 **[Live Demo Link](Paste your GitHub Pages link here)**
+
 
 ## ✨ Key Features (Implemented Layouts)
 - **Multi-Category Skill Dashboard:** Explore Tech, Non-Tech, Design, and Business certifications.
